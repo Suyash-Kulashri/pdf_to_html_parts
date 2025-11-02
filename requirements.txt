@@ -1,0 +1,21 @@
+# PDF Processing Libraries
+PyMuPDF>=1.23.0
+pdfplumber>=0.10.0
+camelot-py[cv]>=0.11.0
+
+# Data Processing
+pandas>=2.0.0
+
+# Image Processing (required by camelot)
+opencv-python>=4.8.0
+Pillow>=10.0.0
+
+# Table Detection (required by camelot)
+ghostscript>=0.7
+
+# Optional: For better table detection
+tabula-py>=2.8.0
+
+# OpenAI Integration
+openai>=1.0.0
+python-dotenv>=1.0.0
